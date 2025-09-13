@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>iPhone Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>📱 Moonyx Shop</h1>
+    <button id="theme-toggle">🌙 / ☀️</button>
+  </header>
+
+  <main>
+    <section class="products" id="product-list">
+      <!-- Termékek JS-ből töltődnek -->
+    </section>
+
+    <section class="order-form">
+      <h2>Megrendelés</h2>
+      
+      <!-- ⚠️ Add meg itt a saját Formspree URL-ed -->
+      <form id="orderForm" action="https://formspree.io/f/meoldwjj" method="POST">
+        <label for="product">Termék:</label>
+        <input type="text" name="product" id="product" placeholder="Termék neve" readonly required />
+
+        <label for="email">Email címed:</label>
+        <input type="email" name="email" id="email" placeholder="pl: te@email.hu" required />
+
+        <button type="submit">Rendelés elküldése</button>
+      </form>
+
+      <p id="confirmation" style="display:none;">✅ Köszönjük a rendelést!</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Moonyx Shop. Minden jog fenntartva.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
